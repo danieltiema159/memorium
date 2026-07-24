@@ -7,7 +7,6 @@ export type Case = {
 
 const HRW23 = 'https://www.hrw.org/report/2024/11/25/unchecked-injustice/kenyas-suppression-2023-anti-government-protests'
 const KNCHR24 = 'https://www.knchr.org/Articles/ArtMID/2432/ArticleID/1200/Update-on-the-Status-of-Human-Rights-in-Kenya-during-the-Anti-Finance-Bill-Protests-Monday-1st-July-2024'
-const HRW24 = 'https://www.hrw.org/news/2024/11/05/kenya-security-forces-abducted-killed-protesters'
 const AMN25 = 'https://www.amnestykenya.org/june-2025-issue-of-the-amnesty-kenya-gazette-2/'
 
 export const cases: Case[] = [
@@ -79,7 +78,7 @@ export const cases: Case[] = [
   },
   {
     id:'boniface-kariuki', name:'Boniface Mwangi Kariuki', age:22, date:'2025-06-30', place:'Kenyatta National Hospital, Nairobi', county:'Nairobi', wave:'2025 accountability protests',
-    status:'Confirmed death · responsibility alleged', summary:'A mask vendor shot at close range during 17 June demonstrations; he died in hospital two weeks later.',
+    status:'Death confirmed · responsibility alleged', summary:'A mask vendor shot at close range during 17 June demonstrations; he died in hospital two weeks later.',
     facts:['Video documented a police officer shooting Kariuki in the head at close range.','He was treated at Kenyatta National Hospital and died on 30 June.'],
     allegation:'Two officers were arrested and arraigned in connection with the shooting. Criminal responsibility is for the court to determine.',
     official:'Authorities arrested two police officers after the shooting.',
